@@ -1,0 +1,35 @@
+station_key,rows_pulled,last_date,error
+usgs_willamette_portland,117,2026-12-03,NA
+usgs_columbia_bonneville,0,NA,NA
+usgs_sandy_marmot,122,2026-12-03,NA
+usgs_johnson_milwaukie,122,2026-12-03,NA
+usgs_bullrun_river,122,2026-12-03,NA
+usgs_clackamas_estacada,122,2026-12-03,NA
+usgs_tualatin_westlinn,122,2026-12-03,NA
+usgs_fanno_durham,122,2026-12-03,NA
+usgs_bullrun_res1,0,NA,NA
+usgs_bullrun_res2,0,NA,NA
+nrcs_mthood_swe,NA,2026-12-02,"Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_memory()`:
+! Timeout was reached [wcc.sc.egov.usda.gov]:
+Connection timed out after 120002 milliseconds"
+nrcs_mthood_prcp,NA,2026-12-02,"Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_memory()`:
+! Timeout was reached [wcc.sc.egov.usda.gov]:
+Connection timed out after 120002 milliseconds"
+nrcs_blazedalder_swe,NA,2026-12-02,"Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_memory()`:
+! Timeout was reached [wcc.sc.egov.usda.gov]:
+Connection timed out after 120002 milliseconds"
+nrcs_blazedalder_prcp,NA,2026-12-02,"Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_memory()`:
+! Timeout was reached [wcc.sc.egov.usda.gov]:
+Connection timed out after 120002 milliseconds"
+nrcs_clackamaslake_swe,NA,2026-12-02,"Failed to perform HTTP request.
+Caused by error in `curl::curl_fetch_memory()`:
+! Timeout was reached [wcc.sc.egov.usda.gov]:
+Connection timed out after 120002 milliseconds"
+usdm_multnomah,19,2026-12-01,NA
+usdm_clackamas,19,2026-12-01,NA
+usdm_washington,19,2026-12-01,NA
+manual_pwb_storage,0,NA,NA
